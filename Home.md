@@ -6,6 +6,8 @@
 - [Text and encodings](Text-and-encodings): charsets, base64, quoted-printable, encoded words
 - [Classes](Classes): the classes of the library
 - [Examples](Examples): the example sketches
+- [GUI](GUI): the optional e-mail client for the 240 x 320 display, with screenshots
+- [Dependencies](Dependencies): the libraries and tools needed
 - [Desktop build](Desktop-build): CMake, unit tests and the mail server test
 - [Notes](Notes): limitations
 - [Class documentation (Doxygen)](https://pschatzmann.github.io/TinyEMail/annotated.html): API reference for all classes
